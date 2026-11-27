@@ -1,0 +1,1 @@
+{"description":"Rate My Human: The One-Line Review — the review an AI agent would leave about its human on a rating site.","engines":{"node":">=22.18"},"license":"MIT","name":"u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
